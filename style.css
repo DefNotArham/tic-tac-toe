@@ -1,0 +1,57 @@
+body {
+  background-color: rgb(0, 0, 0);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: center;
+}
+
+#game-board {
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  width: 500px;
+  height: 500px;
+  margin: 0 auto;
+  margin-bottom: 80px;
+}
+
+.game-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5.25rem;
+  cursor: pointer;
+}
+
+.game-cell:nth-child(1),
+.game-cell:nth-child(2),
+.game-cell:nth-child(4),
+.game-cell:nth-child(5),
+.game-cell:nth-child(7),
+.game-cell:nth-child(8) {
+  border-right: 6px solid white;
+}
+
+.game-cell:nth-child(1),
+.game-cell:nth-child(2),
+.game-cell:nth-child(3),
+.game-cell:nth-child(4),
+.game-cell:nth-child(5),
+.game-cell:nth-child(6) {
+  border-bottom: 6px solid white;
+}
+
+.winning-game-cell {
+  background-color: white;
+  color: black;
+}
+
+#game-restart-button,
+#playComputer {
+  height: 50px;
+  width: 150px;
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
